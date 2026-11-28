@@ -1,0 +1,328 @@
+/* PriceCheck Friday — a dark "midnight sale" board. System fonts only, no
+   webfonts, no images: the first load is four small local files. */
+
+:root {
+  --ink: #f2ede6;
+  --ink-dim: #b8b0a4;
+  --bg: #17130e;
+  --panel: #221c15;
+  --panel-2: #2c241a;
+  --line: #3d3325;
+  --gold: #f5b942;
+  --gold-ink: #241a05;
+  --green: #7ddba3;
+  --amber: #f5b942;
+  --grey: #9a938a;
+  --link: #ffd479;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 1080px;
+  padding: 0 16px 48px;
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+a { color: var(--link); }
+
+.site-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding: 20px 0 12px;
+  border-bottom: 3px solid var(--gold);
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand span { color: var(--gold); }
+
+.tagline {
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: 14px;
+}
+
+.hero h1 {
+  font-size: 34px;
+  line-height: 1.15;
+  margin: 28px 0 8px;
+  letter-spacing: -0.5px;
+}
+
+.lede {
+  max-width: 68ch;
+  color: var(--ink-dim);
+  font-size: 17px;
+  margin: 0 0 20px;
+}
+
+.stats {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.stats li {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--ink-dim);
+}
+
+.stats strong {
+  display: block;
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 8px;
+}
+
+.controls label {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-dim);
+}
+
+.controls input,
+.controls select {
+  width: 100%;
+  padding: 9px 10px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.controls input:focus,
+.controls select:focus {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+
+.search { grid-column: span 1; }
+
+.count {
+  color: var(--ink-dim);
+  font-size: 14px;
+  margin: 10px 0 16px;
+}
+
+.grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+  padding: 0;
+  margin: 0;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.store {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--gold);
+}
+
+.verdict {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.verdict-new-low { background: var(--green); color: #0b2e1a; }
+.verdict-strong { background: var(--amber); color: var(--gold-ink); }
+.verdict-routine { background: transparent; color: var(--grey); border: 1px solid var(--grey); }
+
+.card h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+
+.cat { margin: 0; color: var(--ink-dim); font-size: 14px; }
+.cheapest { color: var(--green); font-weight: 700; }
+
+.price { margin: 4px 0 0; font-size: 16px; }
+.price strong { font-size: 26px; color: var(--ink); }
+.price s { color: var(--ink-dim); }
+.price.big strong { font-size: 34px; }
+
+.off {
+  display: inline-block;
+  background: #3a2a08;
+  color: var(--gold);
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.save { margin: 0; color: var(--green); font-weight: 600; font-size: 14px; }
+.meta { margin: 0; color: var(--ink-dim); font-size: 13px; }
+
+.actions {
+  margin: auto 0 0;
+  padding-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-store {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--gold-ink);
+}
+
+.method {
+  margin-top: 24px;
+  padding: 14px 16px;
+  background: var(--panel);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  color: var(--ink-dim);
+  font-size: 14px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  padding: 32px;
+  text-align: center;
+  color: var(--ink-dim);
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+}
+
+.back { margin: 20px 0 0; }
+
+.detail {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-top: 12px;
+}
+
+.detail h1 { font-size: 30px; margin: 10px 0 4px; line-height: 1.2; }
+.detail h2 { font-size: 20px; margin: 28px 0 8px; }
+
+.verdict-line { font-size: 17px; }
+
+.detail dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 18px;
+  margin: 18px 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.detail dt { font-weight: 700; color: var(--ink-dim); }
+.detail dd { margin: 0; }
+
+.note {
+  background: var(--panel-2);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.compare th, .compare td {
+  text-align: left;
+  padding: 9px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.compare tr.here { background: var(--panel-2); }
+.spread { color: var(--ink-dim); font-size: 14px; }
+
+footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-dim);
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .controls { grid-template-columns: 1fr 1fr; }
+  .search { grid-column: span 2; }
+  .hero h1 { font-size: 28px; }
+  .detail h1 { font-size: 24px; }
+  .grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 420px) {
+  .controls { grid-template-columns: 1fr; }
+  .search { grid-column: span 1; }
+}
