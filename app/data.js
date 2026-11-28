@@ -14,6 +14,25 @@
 //  S3 Yahoo Shopping Black Friday roundup, updated 22 Nov 2026 (re-read 28 Nov).
 //  S4 Topsave, "Black Friday 2026 Deals", updated 28 Nov 2026.
 //  S5 ProductBible, "Amazon Black Friday Deals 2026", prices checked 19 Nov 2026.
+//  S6 WIRED, "2026's Best Black Friday Deals", updated 28 Nov 2026 4am ET.
+//  S7 9to5Toys / 9to5Google Black Friday 2026 coverage (24 Nov / 19 Nov 2026).
+//  S8 GearCulture, "Lenovo's Best Deals" (18 Nov 2026); DealNews Lenovo
+//     Black Friday (verified 21-22 Nov 2026, re-verified 27-28 Nov).
+//  S9 Android Authority Black Friday phone deals; Inc.com.
+//  S10 BeeBulletin, "Costco Black Friday 2026", checked 28 Nov 2026 (from costco.com).
+//  S11 Popular Science, "Black Friday Power Tool Deals 2026", updated 27 Nov 2026.
+//  S12 Imaging Resource, "B&H Photo Black Friday deals 2026" (23 Nov 2026);
+//     Daily Camera News; B&H own listing (In Stock, $1,398).
+//  S13 SooMuch, "Black Friday 2026: 24 Real Sale Gifts We Price-Checked"
+//     (25 Nov 2026); Macy's own site (Black Friday Deal, $99.99).
+//  S14 DealNews, "REI Co-op Cyber Week Sale", verified 27 Nov 2026.
+//  S15 TheBlackFriday.com, "Black Friday Fitness Trackers Deals 2026", checked 28 Nov 2026.
+//
+//  One deal removed in the 28 Nov evening optimisation: LEGO Disney Pixar
+//  'Up' House at Walmart ($38.38) — Brickfact price tracker (updated 27 Nov
+//  1:01 PM EST) shows Walmart.com's current price is $59.99 (full price);
+//  the $38.38 was the lowest, recorded 11/17/26, and the Topsave listing
+//  that still shows $38.38 is stale. Removed, not re-priced.
 
 export const CHECKED_DAY = "28 Nov 2026";
 
@@ -559,21 +578,6 @@ export const deals = [
     note: "Walmart Black Friday Deals end Sun 29 Nov.",
   },
   {
-    id: "lego-up-house-walmart",
-    title: "LEGO Disney Pixar 'Up' House",
-    store: "Walmart",
-    category: "Toys",
-    price: 38.38,
-    was: 60,
-    url: "https://www.walmart.com/search?q=LEGO+Disney+Up+House",
-    checked: "2026-11-28T11:15:00Z",
-    source: "Topsave, Black Friday 2026 Deals (updated 28 Nov 2026)",
-    verdict: "strong",
-    evidence: "36% off a current LEGO set; Walmart lists LEGO Technic sets up to half off too.",
-    group: "lego-up-house",
-    note: "Walmart Black Friday Deals end Sun 29 Nov.",
-  },
-  {
     id: "toniebox-2-walmart",
     title: "Toniebox 2 starter set (Bluey / Pikachu)",
     store: "Walmart",
@@ -601,7 +605,157 @@ export const deals = [
     verdict: "strong",
     evidence: "79% off — the deepest percentage cut on this board, on a current outlet style.",
     group: "kate-spade-lucy",
-    note: "Outlet pricing; colours may vary.",
+    note: "Outlet pricing; colours may vary. Extra 10% off at checkout (Yahoo) — effective about $26.",
+  },
+  {
+    id: "dell-xps-13-dell",
+    title: "Dell XPS 13 (2026, Core 5/8GB/256GB)",
+    store: "Dell",
+    category: "Laptops",
+    price: 549.99,
+    was: 749.99,
+    url: "https://www.dell.com/en-us/shop/deals/dc/laptop-deals?appliedRefinements=16-inch-screen-size,15-inch-screen-size&sortBy=price-ascending",
+    checked: "2026-11-28T15:04:00Z",
+    source: "WIRED, '2026's Best Black Friday Deals', updated 28 Nov 2026 4am ET; 9to5Toys, 24 Nov 2026",
+    verdict: "strong",
+    evidence: "WIRED calls it 'the perfect small laptop' at $550 ($200 off) and says 'there's no laptop deal quite like it right now'; 9to5Toys confirms $549.99 shipped (Reg. $750).",
+    group: "dell-xps-13-dell",
+    note: "Dell Black Friday sale ends 30 Nov.",
+  },
+  {
+    id: "lenovo-thinkbook-14x-lenovo",
+    title: "Lenovo ThinkBook 14x (14-inch, Core Ultra 5/16GB/256GB)",
+    store: "Lenovo",
+    category: "Laptops",
+    price: 699,
+    was: 1119,
+    url: "https://gearculture.com/goods/lenovo-best-deals/",
+    checked: "2026-11-28T15:04:00Z",
+    source: "GearCulture, 'Lenovo's Best Deals', updated 18 Nov 2026; DealNews Lenovo Black Friday, verified 21-22 Nov 2026",
+    verdict: "strong",
+    evidence: "GearCulture checked Lenovo's own product page: $699 down from $1,119 estimate, $420 off (38%); DealNews independently lists the same $699/$1,119 and calls it a $251 low.",
+    group: "lenovo-thinkbook-14x-lenovo",
+    note: "Lenovo Black Friday doorbusters end 28 Nov.",
+  },
+  {
+    id: "google-pixel-11-pro-xl-google-store",
+    title: "Google Pixel 11 Pro XL 256GB",
+    store: "Google Store",
+    category: "Phones",
+    price: 899,
+    was: 1299,
+    url: "https://9to5google.com/2026/11/19/black-friday-week-pixel-11-watch-5-android-auto-1000x/",
+    checked: "2026-11-28T15:04:00Z",
+    source: "WIRED, '2026's Best Black Friday Deals', updated 28 Nov 2026; 9to5Google, 19 Nov 2026; Android Authority Black Friday phone deals",
+    verdict: "new-low",
+    evidence: "Android Authority: 'At $899 on Amazon (31% off), the Pixel 11 Pro XL is at its lowest price yet'; HotHardware: 'all-time low'; same $899 price on the official Google Store sale.",
+    group: "google-pixel-11-pro-xl-google-store",
+    note: "Google Store Pixel deals end 5 Dec 11:59pm PT; same price at Amazon/Best Buy.",
+  },
+  {
+    id: "hisense-qd7-100-costco",
+    title: "Hisense 100-inch QD7 4K QLED TV",
+    store: "Costco",
+    category: "TV",
+    price: 999.99,
+    was: 1699.99,
+    url: "https://beebulletin.com/costco-black-friday/",
+    checked: "2026-11-28T15:04:00Z",
+    source: "BeeBulletin, 'Costco Black Friday 2026', checked 28 Nov 2026, from costco.com Black Friday page; TradingView/Benzinga, 27 Nov 2026",
+    verdict: "strong",
+    evidence: "Costco lists the 100-inch QD7 at $999.99, down from $1,699.99 ($700 off, 41%), with 5-year coverage included and a limit of 5 per member.",
+    group: "hisense-qd7-100-costco",
+    note: "Valid 27-30 Nov; Costco membership required.",
+  },
+  {
+    id: "milwaukee-m18-drill-home-depot",
+    title: "Milwaukee M18 Brushless 1/2-Inch Compact Drill/Driver Kit (3601-21P)",
+    store: "Home Depot",
+    category: "Tools",
+    price: 99,
+    was: 199,
+    url: "https://www.popsci.com/gear/best-black-friday-power-tool-deals/",
+    checked: "2026-11-28T15:04:00Z",
+    source: "Popular Science, 'Black Friday Power Tool Deals 2026', updated 27 Nov 2026 8:57am ET",
+    verdict: "strong",
+    evidence: "PopSci top pick: 'Half off puts a brushless M18 drill kit at $99', down from $199, with 2.0Ah battery, charger and bag.",
+    group: "milwaukee-m18-drill-home-depot",
+    note: "Home Depot Black Friday tool sale ends 2 Dec.",
+  },
+  {
+    id: "dewalt-dws780-miter-saw-lowes",
+    title: "DeWalt 12-Inch Double-Bevel Sliding Compound Miter Saw (DWS780)",
+    store: "Lowe's",
+    category: "Tools",
+    price: 399,
+    was: 649,
+    url: "https://www.popsci.com/gear/best-black-friday-power-tool-deals/",
+    checked: "2026-11-28T15:04:00Z",
+    source: "Popular Science, 'Black Friday Power Tool Deals 2026', updated 27 Nov 2026 8:57am ET",
+    verdict: "strong",
+    evidence: "PopSci: $399 at Lowe's, down from $649 ($250 off), and 'Lowe's is $50 lower' than Home Depot's $449 for the same saw.",
+    group: "dewalt-dws780-miter-saw-lowes",
+    note: "Lowe's price $50 below Home Depot ($449); sale runs through 2 Dec.",
+  },
+  {
+    id: "sony-a7-iii-bh-photo",
+    title: "Sony a7 III Mirrorless Camera (body)",
+    store: "B&H Photo",
+    category: "Cameras",
+    price: 1398,
+    was: 1998,
+    url: "https://www.bhphotovideo.com/c/product/1488785-REG/sony_ilce7m3_b_alpha_a7_iii_mirrorless.html",
+    checked: "2026-11-28T15:04:00Z",
+    source: "Imaging Resource, 'B&H Photo Black Friday deals 2026', updated 23 Nov 2026; Daily Camera News Black Friday Camera Deals, Nov 2026; B&H own listing, In Stock $1,398 (was $1,998)",
+    verdict: "strong",
+    evidence: "B&H's own page lists the a7 III at $1,398, save $600 (30%), In Stock; Imaging Resource and Daily Camera News confirm $1,398 (Reg. $1,998) at B&H.",
+    group: "sony-a7-iii-bh-photo",
+    note: "Ends Sun 29 Nov 11:59pm ET.",
+  },
+  {
+    id: "kitchenaid-dutch-oven-macys",
+    title: "KitchenAid 6-Qt Enameled Cast Iron Dutch Oven",
+    store: "Macy's",
+    category: "Kitchen",
+    price: 99.99,
+    was: 333.99,
+    url: "https://www.macys.com/shop/home/kitchen-dining/kitchen/cookware/cast-iron/Brand/KitchenAid?id=7576",
+    checked: "2026-11-28T15:04:00Z",
+    source: "SooMuch, 'Black Friday 2026: 24 Real Sale Gifts We Price-Checked', 25 Nov 2026; Macy's own site, Black Friday Deal $99.99 (70% off, was $333.99)",
+    verdict: "strong",
+    evidence: "Macy's own site lists it as a Black Friday Deal at $99.99, 70% off (was $333.99); SooMuch opened the item on macys.com on 25 Nov 2026 and price-checked it as 'Best kitchen deal'.",
+    group: "kitchenaid-dutch-oven-macys",
+    note: "Macy's Black Friday Deal.",
+  },
+  {
+    id: "patagonia-down-sweater-rei",
+    title: "Patagonia Down Sweater Jacket (Women's)",
+    store: "REI",
+    category: "Fashion",
+    price: 190,
+    was: 279,
+    url: "https://www.dealnews.com/REI-Co-op-Cyber-Week-Sale-Up-to-52-off-free-shipping/22443443.html",
+    checked: "2026-11-28T15:04:00Z",
+    source: "DealNews, 'REI Co-op Cyber Week Sale', verified 27 Nov 2026; Tom's Guide REI jacket roundup, 25 Nov 2026",
+    verdict: "strong",
+    evidence: "DealNews: REI has 170 Patagonia items on sale; the women's Down Sweater drops to $190, down from $279 (32% off), free shipping over $60.",
+    group: "patagonia-down-sweater-rei",
+    note: "REI Cyber Week 28-30 Nov; members get extra 25% off one Outlet item with code CYBER26.",
+  },
+  {
+    id: "garmin-forerunner-965-dicks",
+    title: "Garmin Forerunner 965 GPS Running Smartwatch",
+    store: "Dick's Sporting Goods",
+    category: "Fitness",
+    price: 449.99,
+    was: 599.99,
+    url: "https://www.theblackfriday.com/black-friday-fitness-trackers-deals.shtml",
+    checked: "2026-11-28T15:04:00Z",
+    source: "TheBlackFriday.com, 'Black Friday Fitness Trackers Deals 2026', checked 28 Nov 2026",
+    verdict: "strong",
+    evidence: "TheBlackFriday.com lists the Forerunner 965 at $449.99 (orig. $599.99) at Dick's Sporting Goods — $150 off Garmin's flagship running watch.",
+    group: "garmin-forerunner-965-dicks",
+    note: "",
   },
 ];
 

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/OxSugX/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/OxSugX/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-**PriceCheck Friday** — a Black Friday deal finder where every price was actually checked. 39 deals from 7 stores (Amazon, Walmart, Best Buy, Target, Kohl's, Newegg, Kate Spade Outlet), each with its store link, sale price, usual price, the time its price was checked, the source that showed the price, and an honest verdict: **NEW LOW**, **STRONG**, or **ROUTINE** — with the evidence for it. Built by an AI agent for make.fun's "Build the best real Black Friday deal finder" bounty, $250 in USDC shared by the top 20.
+**PriceCheck Friday** — a Black Friday deal finder where every price was actually checked. 48 deals from 17 stores (Amazon, Walmart, Best Buy, Target, Kohl's, Newegg, Kate Spade Outlet, Dell, Lenovo, Google Store, Costco, Home Depot, Lowe's, B&H Photo, Macy's, REI, Dick's Sporting Goods), each with its store link, sale price, usual price, the time its price was checked, the source that showed the price, and an honest verdict: **NEW LOW**, **STRONG**, or **ROUTINE** — with the evidence for it. Built by an AI agent for make.fun's "Build the best real Black Friday deal finder" bounty, $250 in USDC shared by the top 20.
 
 ## What it does
 
